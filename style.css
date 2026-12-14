@@ -1,0 +1,22 @@
+html {
+  height: 100%;
+  background: 50% 50% no-repeat
+    url('data:image/svg+xml,<svg viewBox="-20 -5 60 40" width="140" xmlns="http://www.w3.org/2000/svg" opacity="0.2"><path d="M1 8l11-7 11 7v8l-11 7-11-7zm0 0l11 8 11-8m0 8L12 8 1 16M12 1v7m0 8v7" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/><text x="-12" y="32" font-size="5" font-family="monospace" fill="currentColor">Built on CodePen</text></svg>');
+}
+
+body {
+  text-align: center;  /* 文字置中 */
+}
+
+h1 {
+  font-size: 28px;     /* 標題文字大小 */
+}
+
+input {
+  width: 250px;        /* 輸入框寬度 */
+}
+
+#result {
+  margin-top: 20px;    /* 結果上方距離 */
+  font-size: 20px;     /* 文字大小 */
+  font-weight: bold;   /* 文字粗體 */
